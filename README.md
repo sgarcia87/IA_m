@@ -19,7 +19,7 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | Repositorio | Función y estado |
 |---|---|
 | **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.0. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.1. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/22bc806972d387548ba0d95b33424ae70cb2c050/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
 | [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6 y [seguimiento analítico](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md). Revisión humana/formal y prioridad pendientes. |
 | [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
@@ -30,6 +30,8 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
 ## Resultados y alcance
+
+- [Observación lineal escalable v0.2.1](https://github.com/sgarcia87/iam-certified-reasoning/blob/22bc806972d387548ba0d95b33424ae70cb2c050/integration/tests/scalable_observation/README.md): búsqueda exacta por cardinalidad y coste o cotas verificadas, actualización con nuevas lecturas, detección de contradicciones. 1.600 enumeraciones independientes de estados, 180 casos construidos y dos catálogos de 20.000 lecturas. El límite adaptativo solo vale para el modelo afín exacto.
 
 - [ObservaLab v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine): siete controles numéricos, 36 casos exactos de diseño y seis mutaciones rechazadas; la calibración del modelo no lineal usa aritmética flotante y no certifica una estructura física.
 - [Theta: seguimiento de auditoría](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md): revisión de cotas infinitas, minimalidad y levantamientos de precisión, 50.977 comprobaciones adicionales de valoración.

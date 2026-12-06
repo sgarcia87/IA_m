@@ -60,6 +60,10 @@ Las tres antiguas rutas documentales en IA_m son referencias a sus nuevos destin
 
 Las conclusiones físicas o filosóficas no se deducen automáticamente de los modelos matemáticos. Los resultados negativos y las abstenciones deben permanecer visibles.
 
+## Extensión v0.2.1
+
+[Observación lineal escalable y ciclo de medición](https://github.com/sgarcia87/iam-certified-reasoning/blob/22bc806972d387548ba0d95b33424ae70cb2c050/integration/tests/scalable_observation/README.md), en M1. La interfaz v0.2.1 verifica también los 19 registros congelados de v0.2.0. No se afirma integración semántica general ni optimalidad sin completar la búsqueda.
+
 ## Próximos pasos
 
 1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.

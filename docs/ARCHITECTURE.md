@@ -15,6 +15,8 @@ En problemas de distribuciones, X puede ser un espacio de leyes de probabilidad 
 
 ## 2. Flujo de trabajo propuesto
 
+La [extensión ejecutable v0.2.1](https://github.com/sgarcia87/iam-certified-reasoning/blob/22bc806972d387548ba0d95b33424ae70cb2c050/integration/tests/scalable_observation/README.md) realiza un primer ciclo concreto de planificación, incorporación de informes exactos y recertificación en espacios afines sobre cuerpos primos. Es una composición limitada al dominio de M1; las restantes etapas de aprendizaje y traducción no se integran automáticamente en ese ciclo.
+
     Enunciado / datos y procedencia
               |
     Formalización controlada o propuesta pendiente
