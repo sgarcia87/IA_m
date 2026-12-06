@@ -7,12 +7,13 @@ Actualizado el 6 de diciembre de 2026. Este documento evita duplicar manuscritos
 | Repositorio | Responsabilidad y estado |
 |---|---|
 | IA_m | Proyecto central. Arquitectura, dirección, referencias, evaluación y trazabilidad. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Código y benchmarks de razonamiento verificable. Primer componente M12 ejecutable. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Código y benchmarks de razonamiento verificable. [Integración principal M1–M12 v0.2.0](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration), consultas y certificados estructurados. |
 | [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Manuscrito theta, verificadores, resultados, auditorías y bibliografía. Canonical desde v0.1.6. |
-| [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, identificabilidad e incertidumbre. Informe inicial; software privado y datos de terceros no publicados. |
+| [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, identificabilidad e incertidumbre. [Motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño de medición; datos de terceros excluidos. |
 | [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Fourier y obstrucciones a levantamientos; preserva las versiones citadas de theta. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Investigación matemática de observadores, equivalencia, momentos y reconstrucción. |
 | [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias de indistinguibilidad modular. |
+| [spectral-detection-horizons](https://github.com/sgarcia87/spectral-detection-horizons) | Horizontes de observación y transporte local condicional; sin prueba de RH. |
 | [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) | Línea independiente de modelos inversos relacionados; no inferir por ello una teoría física validada. |
 | [musical-reconstruction-ambiguity](https://github.com/sgarcia87/musical-reconstruction-ambiguity) | Reconstrucción musical mediante fragmentos. |
 | [Structural-Coherence-Audit](https://github.com/sgarcia87/Structural-Coherence-Audit) y [Semantic-Diffraction-in-Conceptual-Graphs](https://github.com/sgarcia87/Semantic-Diffraction-in-Conceptual-Graphs) | Estudios relacionados de grafos y semántica; no son el motor certificado. |
@@ -23,12 +24,12 @@ Otros repositorios especializados de geometría, Q12, tríadas y cubos conservan
 
 | Módulos | Función principal | Estado |
 |---|---|---|
-| M1–M3 | Certificados algebraicos, procedencia, restricciones y levantamientos modulares | Archivos de investigación privados, integración pendiente |
-| M4–M6 | Elección de observaciones, errores acotados, fallos compartidos y fiabilidad/calibración | Archivos de investigación privados, integración pendiente |
-| M7–M8 | Reconstrucción homométrica, estudios theta y certificados de primalidad | Parte matemática theta publicada aparte; motor pendiente |
-| M9–M10 | Momentos condicionados, leyes conjuntas, cotas exactas y diseño de observaciones | Archivos de investigación privados, integración pendiente |
-| M11 | Aprendizaje del orden de consultas a partir de certificación | Archivos de investigación privados, integración pendiente |
-| M12 | Formalización controlada y certificados vinculados al enunciado | Componente inicial publicado, no integración de todos los módulos |
+| M1–M3 | Certificados algebraicos, procedencia, restricciones y levantamientos modulares | Capacidad principal integrada; experimentos auxiliares conservados aparte |
+| M4–M6 | Elección de observaciones, errores acotados, fallos compartidos y fiabilidad/calibración | Capacidad principal integrada; experimentos auxiliares conservados aparte |
+| M7–M8 | Reconstrucción homométrica, estudios theta y certificados de primalidad | Planificación, homometría y primalidad integradas; derivaciones theta publicadas aparte |
+| M9–M10 | Momentos condicionados, leyes conjuntas, cotas exactas y diseño de observaciones | Capacidad principal integrada; experimentos auxiliares conservados aparte |
+| M11 | Aprendizaje del orden de consultas a partir de certificación | Capacidad principal integrada; experimentos auxiliares conservados aparte |
+| M12 | Formalización controlada y certificados vinculados al enunciado | Entrada estructurada y lector controlado integrados; lenguaje libre no certificado |
 
 No debe importarse todo el código de los paquetes de manera indiscriminada. Primero inventariar fuentes, dependencias, licencias, formatos, pruebas y resultados negativos; después extraer componentes independientes y comprobar compatibilidad de interfaces. Evitar resultados repetidos, claves, modelos o datos de terceros sin autorización.
 
@@ -42,6 +43,13 @@ No debe importarse todo el código de los paquetes de manera indiscriminada. Pri
 
 Las tres antiguas rutas documentales en IA_m son referencias a sus nuevos destinos, no copias activas. Sus contenidos originales siguen en el historial y los destinos mantienen las notas copiadas byte a byte. El paquete theta preparado para Zenodo permanece como instantánea histórica; no se ha creado ni modificado un depósito o DOI en esta migración.
 
+## Actualización verificada
+
+- [Motor M1–M12 v0.2.0](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration): interfaz, módulos aislados y controles de integración.
+- [ObservaLab ejecutable v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine): ajuste, calibración y certificados racionales de diseño lineal.
+- [Seguimiento analítico theta](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md): cotas a todos los órdenes y regresiones; revisión humana/formal pendiente.
+- [Poda y transporte local](https://github.com/sgarcia87/spectral-detection-horizons/blob/3d950ef3f7b2f2174467cb1f9afd00cceb19131c/docs/LOCAL_COMPRESSION.md): localización bajo borrados dispersos, transporte para ordenadas distintas y presupuesto uniforme de compresión. Aplicabilidad a ζ no establecida.
+
 ## Evidencia y límites
 
 - [Benchmark theta](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/BENCHMARK_THETA.md): control exacto empatado, cobertura lingüística limitada.
@@ -54,9 +62,9 @@ Las conclusiones físicas o filosóficas no se deducen automáticamente de los m
 
 ## Próximos pasos
 
-1. Integrar módulos por componentes en iam-certified-reasoning, con pruebas independientes y un contrato común de certificados, en lugar de duplicar paquetes.
+1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.
 2. Mantener el manuscrito theta y sus verificadores en padic-theta-observability, con revisión matemática y bibliográfica antes de reivindicar novedad.
-3. Preparar una versión de ObservaLab ejecutable con datos explícitamente licenciados o instrucciones de acceso; separar evidencia científica de validación comercial.
+3. Validar ObservaLab v0.1.0 en nuevas mediciones con incertidumbre instrumental justificada y datos accesibles; separar evidencia científica de validación comercial.
 4. Mantener IA_m como índice y arquitectura; enlazar versiones precisas, sin copiar de nuevo los informes de otras líneas.
 
 La [rama histórica](https://github.com/sgarcia87/IA_m/tree/legacy/semantic-prototype) no debe recibir nuevas versiones del motor. El código original es un antecedente, no una dependencia del nuevo diseño.

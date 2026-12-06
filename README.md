@@ -19,16 +19,21 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | Repositorio | Función y estado |
 |---|---|
 | **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado. Primer componente M12 ejecutable, lector controlado, verificadores y pruebas. M1–M11 aún no integrados. |
-| [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6, demostraciones y verificadores. Revisión humana/formal y prioridad pendientes. |
-| [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental. Informe de grafito y procedencia; el código y los datos del piloto todavía no se distribuyen en este repositorio. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.0. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
+| [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6 y [seguimiento analítico](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md). Revisión humana/formal y prioridad pendientes. |
+| [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
 | [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Fourier y levantamientos p-ádicos. Conserva las antiguas versiones de theta como antecedente. |
 | [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de indistinguibilidad modular. |
+| [spectral-detection-horizons](https://github.com/sgarcia87/spectral-detection-horizons) | Horizontes finitos y transporte local condicional en modelos de cuantiles; no prueba de RH. |
 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
 ## Resultados y alcance
+
+- [ObservaLab v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine): siete controles numéricos, 36 casos exactos de diseño y seis mutaciones rechazadas; la calibración del modelo no lineal usa aritmética flotante y no certifica una estructura física.
+- [Theta: seguimiento de auditoría](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md): revisión de cotas infinitas, minimalidad y levantamientos de precisión, 50.977 comprobaciones adicionales de valoración.
+- [Horizontes: poda y transporte local](https://github.com/sgarcia87/spectral-detection-horizons/blob/3d950ef3f7b2f2174467cb1f9afd00cceb19131c/docs/LOCAL_COMPRESSION.md): revisión condicional de localización y presupuesto local de compresión, 184.800 comparaciones racionales. No se ha establecido la condición para ζ.
 
 - [Benchmark matemático theta](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/BENCHMARK_THETA.md): 40/40 en casos controlados, igual que el control exacto; fuera de alcance en ocho reformulaciones.
 - [Formalización controlada M12](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/FORMALIZACION_M12.md): se bloquearon cinco errores de traducción en 36 frases; persisten límites de comprensión libre. El componente publicado incluye una prueba de migración de 2.000 casos aritméticos.
@@ -37,7 +42,7 @@ El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la proced
 
 El programa histórico de expansión semántica con GPT, embeddings, dualidades y grafos queda separado de la línea vigente. Los experimentos posteriores no demostraron superioridad general de las construcciones geométricas sobre los controles convencionales.
 
-Los prototipos M1–M12 estudian certificación algebraica, observaciones agregadas, planificación adaptativa, fallos compartidos, aprendizaje de fiabilidad y formalización controlada. Son componentes experimentales separados. **Todavía no existe un motor unificado M1–M12 ni un sistema de producción instalable desde esta rama.** La implementación disponible se desarrolla en iam-certified-reasoning.
+Los prototipos M1–M12 estudian certificación algebraica, observaciones agregadas, planificación adaptativa, fallos compartidos, aprendizaje de fiabilidad y formalización controlada. Las capacidades principales comparten una [interfaz estructurada de consultas y certificados](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration) con backends aislados. Pruebas: 19 ejemplos verificados, 38 mutaciones rechazadas, 32 decisiones cruzadas en 8 tablas y un certificado M9/M10 idéntico. **No es una integración semántica general ni un sistema autónomo de producción.** Los experimentos subsidiarios conservan sus propios ámbitos.
 
 ## Documentación
 

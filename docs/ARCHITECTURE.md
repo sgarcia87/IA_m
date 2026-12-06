@@ -1,6 +1,6 @@
 # IA_m — arquitectura de investigación
 
-**Estado: diseño de integración, 6 de diciembre de 2026.** Esta página establece el contrato conceptual de los futuros componentes. No describe una implementación unificada. El primer componente M12 ejecutable está publicado en [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning).
+**Estado: primera integración ejecutable, 6 de diciembre de 2026.** Esta página establece el contrato conceptual. La [versión v0.2.0](https://github.com/sgarcia87/iam-certified-reasoning/tree/c3bc05f29c0c85b6b23ac62948a1f5216490d455/integration) integra las capacidades principales de M1–M12 mediante consultas estructuradas, backends aislados y registros verificables. No realiza todavía composición autónoma general de las operaciones ni comprensión libre certificada. El [motor ObservaLab](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) comparte el principio de separar cálculo, modelo y alcance de la evidencia.
 
 ## 1. Separar realidad admisible, observación y conclusión
 
