@@ -35,6 +35,8 @@ La [extensión ejecutable v0.2.1](https://github.com/sgarcia87/iam-certified-rea
 
 No toda tarea necesita todos los pasos. El cálculo exacto y el motor de interpretación deben permanecer separados. Una traducción propuesta por un modelo de lenguaje se confirma por un procedimiento independiente o se presenta como una conclusión condicional; no se certifica automáticamente un significado desconocido.
 
+La [extensión v0.2.2](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md) separa el cálculo reutilizable de premisas, las conclusiones y sus verificaciones individuales. Las propuestas externas de factores y de siguiente primo tampoco son evidencia por sí solas: M8 exige pruebas aritméticas y los testigos de todos los enteros intermedios. Estas son interfaces concretas, no un orquestador autónomo general.
+
 ## 3. Contratos que deben compartirse
 
 | Componente | Responsabilidad | Garantía o límite |

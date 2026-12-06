@@ -19,7 +19,7 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | Repositorio | Función y estado |
 |---|---|
 | **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.1. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/22bc806972d387548ba0d95b33424ae70cb2c050/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.2. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
 | [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6 y [seguimiento analítico](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md). Revisión humana/formal y prioridad pendientes. |
 | [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
@@ -30,6 +30,8 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
 ## Resultados y alcance
+
+- [Comparativa con SymPy y certificación por lotes v0.2.2](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md): 1.652 casos reproducidos (1.596 certificados, 24 abstenciones compartidas y 32 adicionales). Ventaja de generación local frente a SymPy 1.14 en álgebra modular; NumPy exacto supera al motor original en dimensiones grandes. Reutilización de premisas y certificado del siguiente primo mediante propuestas de factores no confiables. No se afirma superioridad general.
 
 - [Observación lineal escalable v0.2.1](https://github.com/sgarcia87/iam-certified-reasoning/blob/22bc806972d387548ba0d95b33424ae70cb2c050/integration/tests/scalable_observation/README.md): búsqueda exacta por cardinalidad y coste o cotas verificadas, actualización con nuevas lecturas, detección de contradicciones. 1.600 enumeraciones independientes de estados, 180 casos construidos y dos catálogos de 20.000 lecturas. El límite adaptativo solo vale para el modelo afín exacto.
 

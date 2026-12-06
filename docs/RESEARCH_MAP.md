@@ -64,6 +64,10 @@ Las conclusiones físicas o filosóficas no se deducen automáticamente de los m
 
 [Observación lineal escalable y ciclo de medición](https://github.com/sgarcia87/iam-certified-reasoning/blob/22bc806972d387548ba0d95b33424ae70cb2c050/integration/tests/scalable_observation/README.md), en M1. La interfaz v0.2.1 verifica también los 19 registros congelados de v0.2.0. No se afirma integración semántica general ni optimalidad sin completar la búsqueda.
 
+## Extensión v0.2.2
+
+[Certificados por lotes y propuestas de primalidad](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md). El motor reutiliza una reducción de las premisas para varias conclusiones afines, ofrece una opción de eliminación vectorizada exacta y acepta candidatos y factores propuestos sin renunciar a testigos del intervalo completo. Se preservan los resultados negativos y abstenciones de la comparación reproducida con SymPy; no hay una ventaja universal frente a otros métodos convencionales.
+
 ## Próximos pasos
 
 1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.
