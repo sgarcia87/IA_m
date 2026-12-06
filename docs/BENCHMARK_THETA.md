@@ -37,3 +37,7 @@ En la consolidación se comprobó el manifiesto de 19 entradas del ZIP privado, 
 El experimento decisivo es comparar un mismo modelo de lenguaje con y sin una interfaz a un verificador exacto, usando enunciados de manuscritos no vistos y reglas congeladas. La interfaz debe traducir el texto, vincular cada hipótesis y operador con su procedencia y abstenerse ante traducciones no certificadas. Medir por separado la fidelidad de formalización, la corrección del cálculo y la tasa de afirmaciones no justificadas. Conservar el control exacto y los casos fuera de alcance. Las pruebas actuales no certifican demostraciones completas.
 
 Esta incorporación es documental. Los módulos privados de M1–M11 no están integrados automáticamente en el código histórico. Las licencias existentes no cambian.
+
+## Continuación
+
+La [formalización controlada M12](FORMALIZACION_M12.md) estudia la fidelidad al enunciado y documenta los resultados posteriores, incluidas las limitaciones de cobertura del híbrido. No modifica retrospectivamente este benchmark.
