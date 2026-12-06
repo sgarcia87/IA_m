@@ -10,43 +10,34 @@ Su origen es la investigación sobre dualidad, equilibrio y síntesis recogida e
 
 ## El problema central
 
-Dado un conjunto de estados admisibles, unas observaciones y una propiedad de interés, queremos saber:
-
-- Qué conclusiones están determinadas por la evidencia.
-- Qué explicaciones distintas siguen siendo compatibles con ella.
-- Qué mediciones adicionales permitirían distinguirlas.
-- Qué representación permite resolver el problema con menor complejidad, sin perder las garantías necesarias.
+Dado un conjunto de estados admisibles, unas observaciones y una propiedad de interés, queremos saber qué conclusiones están determinadas, qué alternativas siguen siendo compatibles, qué mediciones adicionales permitirían distinguirlas y qué representación reduce la complejidad sin perder las garantías necesarias.
 
 IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión del conocimiento. No presupone que una representación geométrica sea mejor que un método convencional: debe demostrarlo mediante comparaciones.
 
-## Estructura de la investigación
+## Repositorios activos
 
-| Línea | Repositorio o ubicación | Función |
-|---|---|---|
-| IA_m | Este repositorio | Proyecto central: arquitectura conceptual, índice de investigación y criterios de evaluación. |
-| Razonamiento certificado | `iam-certified-reasoning` (previsto) | Integración y evaluación de los prototipos M1–M12. |
-| Theta p-ádica | `padic-theta-observability` (previsto) | Clasificación matemática, coordenadas óptimas, obstrucciones y precisión. |
-| ObservaLab | `observa-lab` (previsto) | Aplicaciones experimentales, identificabilidad y auditoría técnica. |
-| Observabilidad matemática | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
-| Dualidad elíptica | [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Resultados sobre Fourier y repositorio actual de la investigación theta. |
-| Homometría | [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de estructuras indistinguibles bajo ciertos observadores. |
+| Repositorio | Función y estado |
+|---|---|
+| **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado. Primer componente M12 ejecutable, lector controlado, verificadores y pruebas. M1–M11 aún no integrados. |
+| [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6, demostraciones y verificadores. Revisión humana/formal y prioridad pendientes. |
+| [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental. Informe de grafito y procedencia; el código y los datos del piloto todavía no se distribuyen en este repositorio. |
+| [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
+| [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Fourier y levantamientos p-ádicos. Conserva las antiguas versiones de theta como antecedente. |
+| [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de indistinguibilidad modular. |
 
-Los tres repositorios previstos se incorporarán al índice cuando se hayan creado y migrado sus materiales. No se presentan como disponibles todavía. El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y la estrategia de migración.
+El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
-## Estado actual
+## Resultados y alcance
+
+- [Benchmark matemático theta](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/BENCHMARK_THETA.md): 40/40 en casos controlados, igual que el control exacto; fuera de alcance en ocho reformulaciones.
+- [Formalización controlada M12](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/FORMALIZACION_M12.md): se bloquearon cinco errores de traducción en 36 frases; persisten límites de comprensión libre. El componente publicado incluye una prueba de migración de 2.000 casos aritméticos.
+- [Manuscrito theta v0.1.6](https://github.com/sgarcia87/padic-theta-observability/blob/b01a35a062d8df8b60af1aa52ee6f5c267b7d11f/docs/THETA_CONSOLIDATED.md): mínimos de corrección, coordenadas óptimas, precisión, soportes y reparación del fallo tardío. No equivale a arbitraje humano ni formal.
+- [Auditoría de grafito medido](https://github.com/sgarcia87/observa-lab/blob/8df7c9f0b3db8b4d54643cecb236e86b079ea480/docs/OBSERVA_LAB_GRAFITO.md): ventajas predictivas localizadas, sin identificación estructural robusta.
 
 El programa histórico de expansión semántica con GPT, embeddings, dualidades y grafos queda separado de la línea vigente. Los experimentos posteriores no demostraron superioridad general de las construcciones geométricas sobre los controles convencionales.
 
-Los prototipos M1–M12 desarrollados después estudian certificados algebraicos, observaciones agregadas, planificación adaptativa, fallos compartidos, aprendizaje de fiabilidad y formalización controlada. Son componentes experimentales separados. **Todavía no existe un motor unificado M1–M12 publicado ni un sistema de producción instalable desde esta rama.**
-
-Evidencia disponible:
-
-| Resultado | Alcance |
-|---|---|
-| [Benchmark matemático theta](docs/BENCHMARK_THETA.md) | 40/40 en casos controlados, igual que el control exacto; fuera de alcance en ocho reformulaciones. |
-| [Formalización controlada M12](docs/FORMALIZACION_M12.md) | Se bloquearon cinco errores de traducción en 36 frases; persisten límites de comprensión libre. |
-| [Auditoría de grafito medido](docs/OBSERVA_LAB_GRAFITO.md) | Ventajas predictivas localizadas, sin identificación estructural robusta. |
-| [Manuscrito theta v0.1.6](https://github.com/sgarcia87/elliptic-fourier-duality/blob/95ceffd9d285579391e541f1b4b3bd7989c54477/docs/THETA_CONSOLIDATED.md) | Demostraciones y verificadores de mínimos de corrección y observabilidad; arbitraje humano/formal y prioridad pendientes. |
+Los prototipos M1–M12 estudian certificación algebraica, observaciones agregadas, planificación adaptativa, fallos compartidos, aprendizaje de fiabilidad y formalización controlada. Son componentes experimentales separados. **Todavía no existe un motor unificado M1–M12 ni un sistema de producción instalable desde esta rama.** La implementación disponible se desarrolla en iam-certified-reasoning.
 
 ## Documentación
 
@@ -54,7 +45,7 @@ Evidencia disponible:
 - [Mapa de repositorios, resultados y próximos pasos](docs/RESEARCH_MAP.md)
 - [Archivo histórico y trazabilidad](docs/LEGACY.md)
 
-La arquitectura describe el objetivo y las interfaces conceptuales, no funcionalidades que ya estén integradas. Cada afirmación debe conservar su alcance y sus hipótesis. Una demostración correcta no certifica por sí sola la traducción del enunciado; una mejora de ajuste no identifica por sí sola la estructura física.
+La arquitectura describe el objetivo y las interfaces conceptuales, no funcionalidades que ya estén integradas. Una demostración correcta no certifica por sí sola la traducción del enunciado; una mejora de ajuste no identifica por sí sola la estructura física.
 
 ## Cómo contribuir
 

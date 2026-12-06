@@ -22,7 +22,7 @@ El [README original](https://github.com/sgarcia87/IA_m/blob/ead32f620d3608ec505f
 
 Se inspeccionó el árbol completo, el README, las licencias, las dependencias, la estructura de los tres scripts y las tres notas recientes. No se ejecutó el prototipo histórico, ni se hizo una nueva auditoría matemática de los PDF. La decisión de archivar se basa en la separación de responsabilidades del proyecto, no en declarar que todos los materiales históricos sean erróneos. Los archivos binarios se conservan por sus objetos Git originales.
 
-Las tres notas recientes permanecen en main con el contenido anterior intacto, hasta su traslado comprobado a los repositorios especializados. Las licencias originales se conservan en ambas ramas. El historial y los enlaces a commits permiten recuperar los archivos.
+Las tres notas recientes fueron trasladadas íntegramente a sus repositorios especializados; en main permanecen referencias a los destinos y los contenidos originales se conservan en el historial. Las licencias originales se conservan en ambas ramas. El historial y los enlaces a commits permiten recuperar los archivos.
 
 Para consultar el estado antiguo se puede usar:
 

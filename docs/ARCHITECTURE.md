@@ -1,6 +1,6 @@
 # IA_m — arquitectura de investigación
 
-**Estado: diseño de integración, 6 de diciembre de 2026.** Esta página establece el contrato conceptual de los futuros componentes. No describe una implementación unificada que ya esté disponible.
+**Estado: diseño de integración, 6 de diciembre de 2026.** Esta página establece el contrato conceptual de los futuros componentes. No describe una implementación unificada. El primer componente M12 ejecutable está publicado en [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning).
 
 ## 1. Separar realidad admisible, observación y conclusión
 
@@ -55,7 +55,7 @@ Las nuevas reglas requieren datos de referencia fiables, pruebas positivas y neg
 
 ## 5. Evaluación y criterio de publicación
 
-La integración prevista en iam-certified-reasoning debe mantener solucionadores y verificadores separados, casos congelados y controles exactos convencionales. Un resultado negativo es parte de la investigación. Para una afirmación de superioridad, comparar algoritmos con los mismos datos, hipótesis, herramientas y presupuesto.
+La integración progresiva en [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) debe mantener solucionadores y verificadores separados, casos congelados y controles exactos convencionales. Un resultado negativo es parte de la investigación. Para una afirmación de superioridad, comparar algoritmos con los mismos datos, hipótesis, herramientas y presupuesto.
 
 El piloto theta es una demostración de aplicación de reglas, no una prueba de teoremas universales por IA_m. El piloto de grafito es una comparación experimental bajo modelos empíricos, no una identificación de la estructura. Los resultados matemáticos completos y la validación experimental deben vivir en sus repositorios especializados.
 
