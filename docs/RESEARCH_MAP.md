@@ -80,9 +80,15 @@ Las conclusiones físicas o filosóficas no se deducen automáticamente de los m
 
 [Adaptación bajo cobertura parcial y catálogo mixto](https://github.com/sgarcia87/iam-certified-reasoning/blob/f94dc48b472da3502fa351fba62dd63ca9a0c46e/integration/tests/adaptive_partial_sources/README.md). El óptimo minimax cerrado de v0.2.4 no requiere un grafo completo: los conjuntos de fuentes pueden diferir, ser disjuntos o tener réplicas extra, si cada coordenada libre posee al menos 2t+1 fuentes y el presupuesto de fallos es global. La operación adicional comprueba esas hipótesis, entrega un contraejemplo para cobertura insuficiente desde el historial vacío y recertifica prefijos de la política. Se reproduce la nueva prueba de Dot (390.241 escenarios) y se comprueba por enumeración independiente un caso mixto sin direcciones triplicadas, utilizando M6 para resolver el minimax finito. Añadir una causa común puede destruir la identificabilidad completa. No se ha resuelto la caracterización general ni el ruido continuo; falta revisión externa y prioridad bibliográfica.
 
+## Investigación abierta: frontera geométrica de fallos mixtos (6 de diciembre de 2026)
+
+[Experimento y certificados](https://github.com/sgarcia87/iam-certified-reasoning/blob/b15ef149973c989306741798b85d04a0f353b609/research/mixed-source-geometry/README.md), rama de investigación de iam-certified-reasoning sobre la base v0.2.5. No es una nueva versión de integración. El piloto compara las 4.096 familias de fallo por catálogo, manteniendo las tres parejas internas de fuente y variando las doce parejas cruzadas; cada reporte admite errores dentro de una sola pareja permitida o sus subconjuntos, no fallos simultáneos de parejas distintas. En el testigo F₁₁, el mismo matroide uniforme de rango dos y la misma familia de fallos no determinan el óptimo adaptativo: cinco frente a seis consultas, con óptimo fijo seis en ambos. El informe enlazado documenta los algoritmos, controles y límites. No se deduce una ley general de la geometría ni una ventaja industrial.
+
+Responsabilidad: el código y los certificados permanecen en iam-certified-reasoning; relational-geometry-observability registra la conexión matemática por referencia, e IA_m conserva el índice y el estado. ObservaLab permanece sin cambios: su incertidumbre instrumental continua requiere un modelo y validación propios. Pendientes: auditoría independiente por otro agente/humano, revisión bibliográfica y búsqueda de invariantes proyectivos o criterios más baratos que el minimax completo.
+
 ## Próximos pasos
 
-1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.
+1. Mantener la integración estable v0.2.5; investigar y auditar la frontera geométrica antes de cualquier migración, y avanzar hacia composición explícita entre dominios con pruebas independientes.
 2. Mantener el manuscrito theta y sus verificadores en padic-theta-observability, con revisión matemática y bibliográfica antes de reivindicar novedad.
 3. Validar ObservaLab v0.1.0 en nuevas mediciones con incertidumbre instrumental justificada y datos accesibles; separar evidencia científica de validación comercial.
 4. Mantener IA_m como índice y arquitectura; enlazar versiones precisas, sin copiar de nuevo los informes de otras líneas.
