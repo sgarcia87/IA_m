@@ -53,6 +53,8 @@ Las tres antiguas rutas documentales en IA_m son referencias a sus nuevos destin
 
 ## Evidencia y límites
 
+- [Verificación formal de observabilidad adaptativa en Lean](https://github.com/sgarcia87/iam-certified-reasoning/tree/107757afef7f51e2b1e03cee29f39bb1d07cf027/formal/lean): el teorema `minimum_five_or_six` establece el mínimo exacto de cinco o seis consultas para seis sondas afines de pendientes distintas, costes unitarios, una máscara de hasta dos fallos, las tres parejas obligatorias y fallos individuales admitidos. Seis módulos, 69 declaraciones de teorema y 30 dependencias de axiomas revisadas en [la ejecución satisfactoria](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47718670186), sin `sorryAx` ni axiomas de evaluación nativa detectados. Formalización de los enunciados, no certificación del código Python, rc2 ni theta. Revisión humana y prioridad pendientes.
+
 - [Benchmark theta](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/BENCHMARK_THETA.md): control exacto empatado, cobertura lingüística limitada.
 - [Formalización M12](https://github.com/sgarcia87/iam-certified-reasoning/blob/a455f3bac5e0f78b7e30aa550d244b393c8915b1/docs/FORMALIZACION_M12.md): la política determinista precede a la propuesta neuronal; las pruebas sintéticas no prueban comprensión general.
 - [Grafito medido](https://github.com/sgarcia87/observa-lab/blob/8df7c9f0b3db8b4d54643cecb236e86b079ea480/docs/OBSERVA_LAB_GRAFITO.md): comparación de modelos rivales dentro de cada curva. No hay identificación robusta ni servicio industrial validado.
