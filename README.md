@@ -1,3 +1,27 @@
+# IA_m — estado de investigación (6 de diciembre de 2026)
+
+**Línea actual: observabilidad, auditoría matemática y selección certificada de nuevas observaciones.**
+
+La investigación reciente separa los estados posibles de sus observaciones, distingue entre una conclusión determinada y una hipótesis compatible, y busca testigos de indistinguibilidad cuando la evidencia no basta. La descripción histórica del prototipo semántico se conserva más abajo; las extensiones matemáticas no están integradas automáticamente en ese código.
+
+## Resultados públicos relacionados
+
+- [Observabilidad no lineal: estados, momentos y acoplamientos de signo](https://github.com/sgarcia87/relational-geometry-observability/blob/cd85e19394fe6f5e553b399511b5e1fd9135f073/extensions/nonlinear-observability/README.md). Clasificación exacta de fibras para observaciones monomiales de magnitud y signo; distinción entre momentos separados y ley conjunta; controles sobre Q12 y un ejemplo homométrico de apilamientos.
+- [Bloques de Frobenius ocultos y normalización finita de theta](https://github.com/sgarcia87/elliptic-fourier-duality/blob/d42a98f20bae9974fc8248f17f962634c0c9dde3/docs/THETA_DWORK.md). Caso aritmético específico de pérdida de información y recuperación de un bloque necesario para la cancelación de denominadores.
+- [Homometría modular](https://github.com/sgarcia87/modular-homometry) y [homometría cosmológica](https://github.com/sgarcia87/cosmological-homometry): modelos relacionados de problemas inversos.
+
+## Alcance de las pruebas recientes
+
+Los paquetes privados M1–M7 investigan certificación algebraica, levantamientos p-ádicos, planificación adaptativa, errores de lectura, fallos compartidos y reconstrucción homométrica. M7 incluye censos matemáticos de apilamientos de períodos 18, 20 y 22; la nota pública enlazada reproduce un testigo concreto, no todo ese censo ni el planificador completo. La planificación y los criterios lineales utilizan métodos clásicos; no se afirma superioridad general frente a algoritmos equivalentes. Las pruebas semánticas anteriores tampoco establecieron ventaja frente a los controles convencionales.
+
+El siguiente problema de investigación es caracterizar las fibras de observaciones polinómicas agregadas, distinguiendo estados puntuales, momentos y leyes conjuntas, con hipótesis explícitas sobre el dominio y los errores. La teoría general, la validación experimental y la revisión de prioridad bibliográfica siguen pendientes. No se reivindica una teoría física de la consciencia ni de la gravedad.
+
+Los nuevos suplementos tienen sus propias condiciones de uso en sus repositorios. Esta actualización es exclusivamente documental: no altera el código histórico ni las licencias existentes de IA_m. Los paquetes privados no se redistribuyen aquí.
+
+---
+
+## Descripción histórica del prototipo
+
 IA-m.ai
 
 # IA_m
