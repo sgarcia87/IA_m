@@ -19,7 +19,7 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | Repositorio | Función y estado |
 |---|---|
 | **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.3. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/1567ace5e56d000507d70d652e83463e00ec4deb/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.4. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
 | [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6 y [seguimiento analítico](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md). Revisión humana/formal y prioridad pendientes. |
 | [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
@@ -30,6 +30,9 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
 ## Resultados y alcance
+
+- [Adaptación con coste óptimo y fuentes completas v0.2.4](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/adaptive_repeats/README.md): el óptimo ponderado para coordenadas afines independientes con réplicas se extiende a una cuadrícula completa de fuentes, bajo un presupuesto de fuentes enteras defectuosas. El motor comprueba la libertad de las coordenadas y recertifica cada historial de la política. 60 comparaciones minimax, 6.410 reportes, 39.026 prefijos y 300 casos afines; 3.068 mutaciones rechazadas. No cubre causas comunes solapadas, catálogos arbitrarios ni ruido continuo.
+- [Primalidad con pistas recursivas](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/recursive_hints/README.md): 24 cadenas dirigidas y sus intervalos de siguiente primo certificados sin importar SymPy, conservando el verificador anterior. Las pistas completas no resuelven la búsqueda de factores desconocidos ni las 31 abstenciones históricas.
 
 - [Observación robusta v0.2.3](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md): planificación fija y decodificación con máscaras de fallo declaradas, incluidas fuentes completas y causas comunes. 1.000 planes y 3.000 reportes comprobados por enumeración de estados, 4.002 mutaciones inválidas rechazadas, óptimos de tres y seis lecturas en catálogos redundantes de 96 y 480 sondas. Se revisaron las 23 mutaciones aceptadas del informe previo de Claude: 22 testigos equivalentes o alternativos válidos y un contador diagnóstico no vinculante. No se afirma optimalidad adaptativa, detección autónoma de fallos ni tratamiento de ruido continuo.
 

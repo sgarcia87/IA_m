@@ -72,6 +72,10 @@ Las conclusiones físicas o filosóficas no se deducen automáticamente de los m
 
 [Planificación robusta por fuentes y decodificación](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md). El motor conserva las diferencias de supervivencia entre lecturas algebraicamente equivalentes. Las restricciones solapadas se resuelven mediante cortes y certificados de exclusión; las separables mediante subplanes afines. Los reportes parciales producen un valor identificado, dos estados compatibles con objetivos distintos o certificados de incompatibilidad por rama. Garantías condicionadas a las máscaras declaradas; la búsqueda incompleta devuelve cotas, no un falso óptimo. Se mantiene la compatibilidad con los registros anteriores comprobados.
 
+## Extensión v0.2.4
+
+[Adaptación de coste óptimo](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/adaptive_repeats/README.md) y [pistas recursivas de primalidad](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/recursive_hints/README.md). Se integra un óptimo minimax cerrado para coordenadas independientes con réplicas completas: vale tanto con errores individuales como con un presupuesto de fuentes defectuosas en una cuadrícula completa. La extensión excluye fuentes únicamente tras una contradicción con un valor certificado. La prueba general para catálogos mixtos o causas solapadas sigue pendiente; los planificadores M5/M6 conservan su dominio finito. M8 usa tablas de factores descendientes sin modificar el verificador de Pocklington; 24 regresiones dirigidas pasan en modo offline. Se verifican 19 registros congelados y cinco ejemplos de versiones anteriores. El nuevo resultado matemático requiere revisión humana/formal y bibliográfica; no se afirma prioridad ni superioridad general.
+
 ## Próximos pasos
 
 1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.

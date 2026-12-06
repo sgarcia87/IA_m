@@ -39,6 +39,8 @@ La [extensión v0.2.2](https://github.com/sgarcia87/iam-certified-reasoning/blob
 
 La [extensión v0.2.3](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md) añade planificación fija y decodificación robusta de observaciones afines sobre cuerpos primos, con máscaras de fallo declaradas. Las sondas equivalentes algebraicamente solo se comprimen si también tienen la misma supervivencia ante los fallos permitidos. Los informes pueden identificar el objetivo aunque no identifiquen la fuente defectuosa. No se infiere automáticamente la topología de fallos ni se promete un óptimo adaptativo.
 
+La [extensión v0.2.4](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/adaptive_repeats/README.md) verifica la independencia afín mediante direcciones de inversa por la derecha y una relación del objetivo. Para catálogos completos de réplicas y costes constantes por coordenada, utiliza el óptimo de coste inicial y distingue el presupuesto de errores individuales del de fuentes completas. Una fuente se excluye solo si su reporte contradice una coordenada ya certificada bajo el modelo. Los historiales fuera de esa política y los modelos no admitidos no se certifican con esta fórmula. La [extensión recursiva de M8](https://github.com/sgarcia87/iam-certified-reasoning/blob/8929bdf06d3d6cbb3155d6c4a5d51fe66be7495f/integration/tests/recursive_hints/README.md) trata todos los factores propuestos como evidencia pendiente de verificación, con SymPy opcional y el formato de prueba anterior intacto.
+
 ## 3. Contratos que deben compartirse
 
 | Componente | Responsabilidad | Garantía o límite |
