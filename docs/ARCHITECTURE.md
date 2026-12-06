@@ -1,0 +1,66 @@
+# IA_m — arquitectura de investigación
+
+**Estado: diseño de integración, 6 de diciembre de 2026.** Esta página establece el contrato conceptual de los futuros componentes. No describe una implementación unificada que ya esté disponible.
+
+## 1. Separar realidad admisible, observación y conclusión
+
+Sea X un conjunto explícito de estados admisibles, O una familia de operadores de observación, y g una propiedad de interés. Para un informe y, con el modelo de errores fijado, definimos
+
+    C(y) = {x en X : x es compatible con y}
+    A(y) = {g(x) : x en C(y)}.
+
+Si C(y) es vacío, la evidencia y el modelo son incompatibles. Si A(y) tiene un único elemento, la propiedad está determinada. Si contiene varios valores, hay ambigüedad: el sistema debe conservarla y, si puede, producir testigos compatibles de respuestas diferentes. Si no puede calcular el conjunto o un certificado válido, debe distinguir ese límite computacional de la falta matemática de identificación.
+
+En problemas de distribuciones, X puede ser un espacio de leyes de probabilidad en lugar de estados puntuales. Los histogramas marginales no equivalen a su distribución conjunta. Ante fallos compartidos, el conjunto compatible puede ser una unión de componentes disjuntas; reducirlo automáticamente a un solo intervalo puede perder información.
+
+## 2. Flujo de trabajo propuesto
+
+    Enunciado / datos y procedencia
+              |
+    Formalización controlada o propuesta pendiente
+              |
+    Hipótesis + dominio + modelo de observación y error
+              |
+    Motor de cálculo y construcción de testigos
+              |
+    Verificador independiente del certificado
+              |
+    Conclusión / alternativas / abstención
+              |
+    Diseño de la próxima observación
+              |
+    Aprendizaje y revisión de hipótesis
+
+No toda tarea necesita todos los pasos. El cálculo exacto y el motor de interpretación deben permanecer separados. Una traducción propuesta por un modelo de lenguaje se confirma por un procedimiento independiente o se presenta como una conclusión condicional; no se certifica automáticamente un significado desconocido.
+
+## 3. Contratos que deben compartirse
+
+| Componente | Responsabilidad | Garantía o límite |
+|---|---|---|
+| Formalización | Operadores, variables, hipótesis, objetivo y vínculo con el texto fuente | Una propuesta fuera de la gramática no equivale a comprensión certificada. |
+| Modelo de evidencia | Mediciones, dependencias, precisión y errores admisibles | La garantía es condicional al modelo, no una prueba de su fidelidad al mundo. |
+| Solucionador | Construcción de conclusiones, cotas o alternativas | Una heurística puede proponer; no debe presentar como probado lo no certificado. |
+| Verificador | Comprobar el cálculo, sus testigos y sus premisas formales | La verificación aritmética no certifica por sí sola el significado de una frase. |
+| Planificador | Elegir mediciones disponibles según coste y capacidad de identificación | Distinguir óptimo fijo, adaptativo, esperado y de peor caso. |
+| Aprendizaje | Estimar fiabilidad y proponer nuevas hipótesis o reglas | Cambiar la estrategia no cambia automáticamente el criterio de prueba. |
+| Representación | Proponer transformaciones y comprobar qué conservan | No afirmar que toda geometría reduzca complejidad. |
+
+Los formatos de salida deben incluir la versión, el identificador de las premisas, la procedencia, el método y el estado del certificado. Un hash permite comprobar integridad y vinculación, no demuestra autenticidad ni equivalencia semántica.
+
+## 4. Niveles de aprendizaje
+
+El orden adaptativo de consultas cuenta con pruebas sintéticas en los prototipos de M11. El descubrimiento de dependencias entre fuentes, la adquisición de reglas de formalización nuevas y la revisión autónoma de relaciones son objetivos posteriores. No se han demostrado como un aprendizaje autónomo general.
+
+Las nuevas reglas requieren datos de referencia fiables, pruebas positivas y negativas, comparación con una versión congelada y un procedimiento de retirada ante contraejemplos. No debe confundirse concordancia entre dos modelos de lenguaje con verificación independiente.
+
+## 5. Evaluación y criterio de publicación
+
+La integración prevista en iam-certified-reasoning debe mantener solucionadores y verificadores separados, casos congelados y controles exactos convencionales. Un resultado negativo es parte de la investigación. Para una afirmación de superioridad, comparar algoritmos con los mismos datos, hipótesis, herramientas y presupuesto.
+
+El piloto theta es una demostración de aplicación de reglas, no una prueba de teoremas universales por IA_m. El piloto de grafito es una comparación experimental bajo modelos empíricos, no una identificación de la estructura. Los resultados matemáticos completos y la validación experimental deben vivir en sus repositorios especializados.
+
+## 6. Relación con la investigación original
+
+La dualidad, el equilibrio, la síntesis y la representación geométrica motivaron la exploración de relaciones y observadores. Su valor científico se evalúa mediante problemas formales, comparación con alternativas y evidencia reproducible. Una analogía con la percepción o la consciencia no se toma como demostración de una propiedad física o cognitiva.
+
+El [archivo histórico](LEGACY.md) conserva la implementación inicial. El [mapa de investigación](RESEARCH_MAP.md) delimita los componentes vigentes y el plan de migración.

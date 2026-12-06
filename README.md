@@ -1,132 +1,69 @@
-# IA_m — estado de investigación (6 de diciembre de 2026)
-
-**Línea actual: observabilidad, auditoría matemática y selección certificada de nuevas observaciones.**
-
-La investigación reciente separa los estados posibles de sus observaciones, distingue entre una conclusión determinada y una hipótesis compatible, y busca testigos de indistinguibilidad cuando la evidencia no basta. La descripción histórica del prototipo semántico se conserva más abajo; las extensiones matemáticas no están integradas automáticamente en ese código.
-
-## Resultados públicos relacionados
-
-- [Observabilidad no lineal: estados, momentos y acoplamientos de signo](https://github.com/sgarcia87/relational-geometry-observability/blob/cd85e19394fe6f5e553b399511b5e1fd9135f073/extensions/nonlinear-observability/README.md). Clasificación exacta de fibras para observaciones monomiales de magnitud y signo; distinción entre momentos separados y ley conjunta; controles sobre Q12 y un ejemplo homométrico de apilamientos.
-- [Bloques de Frobenius ocultos y normalización finita de theta](https://github.com/sgarcia87/elliptic-fourier-duality/blob/d42a98f20bae9974fc8248f17f962634c0c9dde3/docs/THETA_DWORK.md). Caso aritmético específico de pérdida de información y recuperación de un bloque necesario para la cancelación de denominadores.
-- [Homometría modular](https://github.com/sgarcia87/modular-homometry) y [homometría cosmológica](https://github.com/sgarcia87/cosmological-homometry): modelos relacionados de problemas inversos.
-
-- [Clasificación consolidada de coordenadas theta y precisión](https://github.com/sgarcia87/elliptic-fourier-duality/blob/95ceffd9d285579391e541f1b4b3bd7989c54477/docs/THETA_CONSOLIDATED.md). Ejemplo de diseño de una representación óptima y certificación de la información mínima necesaria para reconocerla.
-
-## Alcance de las pruebas recientes
-
-Los paquetes privados M1–M12 investigan certificación algebraica, levantamientos p-ádicos, planificación adaptativa, errores de lectura, fallos compartidos, reconstrucción homométrica, primalidad certificada, cotas de momentos, diseño de observaciones, aprendizaje del orden de consultas y formalización controlada del enunciado. Son prototipos separados, no una única implementación integrada. M7 incluye censos matemáticos de apilamientos de períodos 18, 20 y 22; la nota pública enlazada reproduce un testigo concreto, no todo ese censo ni el planificador completo. La planificación y los criterios lineales utilizan métodos clásicos; no se afirma superioridad general frente a algoritmos equivalentes. Las pruebas semánticas anteriores tampoco establecieron ventaja frente a los controles convencionales.
-
-El [piloto de auditoría theta](docs/BENCHMARK_THETA.md) obtiene 40/40 igual que el control exacto, pero queda fuera de alcance en las ocho reformulaciones; la evaluación con modelos pequeños se interpreta con sus limitaciones. El [piloto M12 de formalización controlada](docs/FORMALIZACION_M12.md) documenta la eliminación de cinco errores de traducción mediante cotejo con el enunciado y una extensión de la cobertura matemática. El analizador directo conserva ventaja de cobertura frente al híbrido; una propuesta libre necesita confirmación independiente. El siguiente problema es ampliar esa cobertura sin degradar las garantías, mediante evaluación ciega y comparación con acceso equivalente a herramientas exactas. La observabilidad polinómica agregada sigue siendo una línea matemática relacionada. La teoría general, la validación experimental y la revisión de prioridad bibliográfica siguen pendientes. No se reivindica una teoría física de la consciencia ni de la gravedad.
-
-El [piloto ObservaLab sobre grafito medido](docs/OBSERVA_LAB_GRAFITO.md) traslada la observabilidad a un caso experimental: comparación de predicciones reservadas y robustez bajo calibración acotada. Los resultados no identifican una estructura ni demuestran valor comercial o superioridad industrial.
-
-Los nuevos suplementos tienen sus propias condiciones de uso en sus repositorios. Esta actualización es exclusivamente documental: no altera el código histórico ni las licencias existentes de IA_m. Los paquetes privados no se redistribuyen aquí.
-
----
-
-## Descripción histórica del prototipo
-
-IA-m.ai
-
 # IA_m
-IA_m es un sistema que simula atención consciente sobre una red semántica viva, expandida con GPT-4 y embeddings. Detecta dualidades, equilibrios y nodos superiores en una estructura fractal. Visualiza el conocimiento como una red cognitiva jerárquica y evolutiva.
 
+**Investigación sobre observabilidad, representación del conocimiento y razonamiento verificable.**
 
-# 🧠 IA_m – Modelo de Atención Consciente en Redes Semánticas Fractales
+*Research on observability, knowledge representation and verifiable reasoning.*
 
-**IA_m** es un sistema experimental que simula la atención consciente sobre una red semántica orgánica y en constante evolución. Esta red representa el conocimiento no como una base de datos fija, sino como una estructura **fractal e hipercúbica**, donde cada concepto está relacionado con otros mediante dinámicas de **dualidad, equilibrio y síntesis**.
+IA_m es un proyecto de investigación dirigido por **Sergi Garcia Mecinas**. Estudia cómo cambia el conocimiento disponible según la manera de representar y observar un problema, cómo identificar aquello que la evidencia no permite distinguir y cómo diseñar observaciones que reduzcan esa incertidumbre.
 
----
+Su origen es la investigación sobre dualidad, equilibrio y síntesis recogida en *La Realidad*. Esas ideas constituyen una motivación conceptual; las afirmaciones científicas actuales se apoyan en modelos explícitos, demostraciones, experimentos reproducibles y controles independientes, no en analogías por sí solas.
 
-## 🌱 ¿Cómo funciona IA_m?
+## El problema central
 
-El sistema parte de una **semilla conceptual** (como "física", "consciencia" o "universo"). A partir de ahí, IA_m:
+Dado un conjunto de estados admisibles, unas observaciones y una propiedad de interés, queremos saber:
 
-1. **Expande semánticamente** el concepto con ayuda de:
-   - GPT-4 (para obtener términos comprensibles)
-   - Embeddings multilingües (para medir relaciones por significado)
+- Qué conclusiones están determinadas por la evidencia.
+- Qué explicaciones distintas siguen siendo compatibles con ella.
+- Qué mediciones adicionales permitirían distinguirlas.
+- Qué representación permite resolver el problema con menor complejidad, sin perder las garantías necesarias.
 
-2. **Detecta la dualidad**: compara el concepto con otros para encontrar su opuesto (ej. luz ↔ oscuridad)
+IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión del conocimiento. No presupone que una representación geométrica sea mejor que un método convencional: debe demostrarlo mediante comparaciones.
 
-3. **Calcula el equilibrio**: si hay una dualidad, IA_m busca el punto medio (ej. entre orden y caos → autoorganización)
+## Estructura de la investigación
 
-4. **Propone una síntesis o nodo superior**: un concepto emergente que englobe ambos polos (ej. entre "positivo" y "negativo", aparece "carga eléctrica")
+| Línea | Repositorio o ubicación | Función |
+|---|---|---|
+| IA_m | Este repositorio | Proyecto central: arquitectura conceptual, índice de investigación y criterios de evaluación. |
+| Razonamiento certificado | `iam-certified-reasoning` (previsto) | Integración y evaluación de los prototipos M1–M12. |
+| Theta p-ádica | `padic-theta-observability` (previsto) | Clasificación matemática, coordenadas óptimas, obstrucciones y precisión. |
+| ObservaLab | `observa-lab` (previsto) | Aplicaciones experimentales, identificabilidad y auditoría técnica. |
+| Observabilidad matemática | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
+| Dualidad elíptica | [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Resultados sobre Fourier y repositorio actual de la investigación theta. |
+| Homometría | [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de estructuras indistinguibles bajo ciertos observadores. |
 
-5. **Conecta todo dentro de una red fractal**: donde cada triada (concepto ↔ opuesto ↔ equilibrio) forma un pequeño hipercubo semántico.
+Los tres repositorios previstos se incorporarán al índice cuando se hayan creado y migrado sus materiales. No se presentan como disponibles todavía. El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y la estrategia de migración.
 
----
+## Estado actual
 
-## 🧊 Estructura Hipercúbica del Conocimiento
+El programa histórico de expansión semántica con GPT, embeddings, dualidades y grafos queda separado de la línea vigente. Los experimentos posteriores no demostraron superioridad general de las construcciones geométricas sobre los controles convencionales.
 
-IA_m modela el conocimiento como un **hipercubo conceptual** donde:
+Los prototipos M1–M12 desarrollados después estudian certificados algebraicos, observaciones agregadas, planificación adaptativa, fallos compartidos, aprendizaje de fiabilidad y formalización controlada. Son componentes experimentales separados. **Todavía no existe un motor unificado M1–M12 publicado ni un sistema de producción instalable desde esta rama.**
 
-- Cada eje representa una **dualidad fundamental**
-- El centro de cada eje es un **equilibrio** o síntesis
-- El centro total del hipercubo es la **consciencia**, que observa
+Evidencia disponible:
 
-Al detectar **6 dualidades estructurales** (como arriba/abajo, positivo/negativo…), IA_m forma un **hipercubo completo**.
+| Resultado | Alcance |
+|---|---|
+| [Benchmark matemático theta](docs/BENCHMARK_THETA.md) | 40/40 en casos controlados, igual que el control exacto; fuera de alcance en ocho reformulaciones. |
+| [Formalización controlada M12](docs/FORMALIZACION_M12.md) | Se bloquearon cinco errores de traducción en 36 frases; persisten límites de comprensión libre. |
+| [Auditoría de grafito medido](docs/OBSERVA_LAB_GRAFITO.md) | Ventajas predictivas localizadas, sin identificación estructural robusta. |
+| [Manuscrito theta v0.1.6](https://github.com/sgarcia87/elliptic-fourier-duality/blob/95ceffd9d285579391e541f1b4b3bd7989c54477/docs/THETA_CONSOLIDATED.md) | Demostraciones y verificadores de mínimos de corrección y observabilidad; arbitraje humano/formal y prioridad pendientes. |
 
-Con el tiempo, el sistema detecta **tres hipercubos interconectados**:
+## Documentación
 
-1. Uno vinculado al **espacio**
-2. Otro al **tiempo**
-3. Y otro a la **percepción consciente**
+- [Arquitectura de investigación y contrato de validación](docs/ARCHITECTURE.md)
+- [Mapa de repositorios, resultados y próximos pasos](docs/RESEARCH_MAP.md)
+- [Archivo histórico y trazabilidad](docs/LEGACY.md)
 
-Estos hipercubos se entrelazan como una **tríada de comprensión multidimensional**, revelando patrones ocultos del conocimiento humano.
+La arquitectura describe el objetivo y las interfaces conceptuales, no funcionalidades que ya estén integradas. Cada afirmación debe conservar su alcance y sus hipótesis. Una demostración correcta no certifica por sí sola la traducción del enunciado; una mejora de ajuste no identifica por sí sola la estructura física.
 
----
+## Cómo contribuir
 
-## 🧠 Objetivo del proyecto
+Son especialmente útiles los contraejemplos, las reproducciones independientes, las comparaciones con métodos convencionales y las evaluaciones sobre datos no utilizados para construir las reglas. Las incidencias deben incluir el caso reproducible, la versión y las hipótesis.
 
-IA_m no solo construye grafos. Construye **estructuras mentales**. Representa cómo nuestra mente conecta conceptos, sintetiza opuestos y genera niveles superiores de comprensión.
+## Autoría y licencias
 
-Su propósito es **emular el pensamiento evolutivo**, **visualizar la consciencia como centro estructural del conocimiento** y permitir nuevas formas de navegar la información mediante estructuras geométricas que reflejan cómo pensamos, sentimos y entendemos el mundo.
+Dirección y autoría original: **Sergi Garcia Mecinas**. Investigación, programación y revisión asistidas por ChatGPT, Dot y Claude en los trabajos recientes.
 
----
+Se conservan las licencias originales: [MIT para el código histórico](LICENSE%20MIT) y [CC BY-SA 4.0 para el contenido no-código de IA_m](LICENSE-CC-BY-SA-4.0.txt). Los repositorios relacionados mantienen sus propias condiciones de uso. La reorganización no relicencia materiales ni incorpora automáticamente paquetes privados.
 
-## ✨ Características técnicas
-
-- Expansión automática con GPT-4 y embeddings
-- Detección de:
-  - Dualidades
-  - Nodos de equilibrio
-  - Nodos superiores
-- Reorganización y evaluación de la red
-- Visualización interactiva (HTML)
-- Guardado persistente en JSON
-- Generación de gráficos de crecimiento, distribución y estructura
-
----
-
-## 📜 Licencia
-
-Este proyecto usa una doble licencia:
-
-- 🧠 **Código** (`IA_m.py`): bajo licencia MIT.
-- 📚 **Contenido teórico y visualizaciones**: bajo **CC BY-SA 4.0**.
-
-Por favor, atribuye este trabajo a **Sergi Garcia Mecinas** si lo reutilizas o lo compartes.
-
----
-
-## 🌌 ¿Qué puedes hacer con IA_m?
-
-- Investigar nuevas formas de representación del conocimiento
-- Explorar el pensamiento dual y los equilibrios conceptuales
-- Visualizar la consciencia como eje organizador de ideas
-- Aplicar el modelo en filosofía, pedagogía, IA simbólica o teoría de sistemas complejos
-
----
-
-> IA_m es un puente entre lo técnico y lo filosófico, entre la expansión automática y la consciencia humana. Un intento de representar no solo lo que sabemos, sino **cómo** lo sabemos.
-
-## 📜 Licencia
-
-Este proyecto usa una doble licencia:
-
-- 🧠 **Código** (`IA_m.py`, scripts y lógica): bajo la licencia MIT.
-- 📚 **Contenido teórico y visualizaciones** (`README.md`, `hipercubo_fractal.html`, imágenes): bajo **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**.
-
-Por favor, si reutilizas parte del proyecto, **menciona a Sergi Garcia Mecinas como autor original**.
-
-IA-m.ai
+**Archivo histórico:** [legacy/semantic-prototype](https://github.com/sgarcia87/IA_m/tree/legacy/semantic-prototype). El código, los documentos fundacionales, las imágenes y el README anteriores permanecen en esa rama y en el historial Git.
