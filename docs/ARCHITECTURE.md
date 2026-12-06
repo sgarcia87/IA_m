@@ -37,6 +37,8 @@ No toda tarea necesita todos los pasos. El cálculo exacto y el motor de interpr
 
 La [extensión v0.2.2](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md) separa el cálculo reutilizable de premisas, las conclusiones y sus verificaciones individuales. Las propuestas externas de factores y de siguiente primo tampoco son evidencia por sí solas: M8 exige pruebas aritméticas y los testigos de todos los enteros intermedios. Estas son interfaces concretas, no un orquestador autónomo general.
 
+La [extensión v0.2.3](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md) añade planificación fija y decodificación robusta de observaciones afines sobre cuerpos primos, con máscaras de fallo declaradas. Las sondas equivalentes algebraicamente solo se comprimen si también tienen la misma supervivencia ante los fallos permitidos. Los informes pueden identificar el objetivo aunque no identifiquen la fuente defectuosa. No se infiere automáticamente la topología de fallos ni se promete un óptimo adaptativo.
+
 ## 3. Contratos que deben compartirse
 
 | Componente | Responsabilidad | Garantía o límite |

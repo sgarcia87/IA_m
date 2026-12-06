@@ -68,6 +68,10 @@ Las conclusiones físicas o filosóficas no se deducen automáticamente de los m
 
 [Certificados por lotes y propuestas de primalidad](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md). El motor reutiliza una reducción de las premisas para varias conclusiones afines, ofrece una opción de eliminación vectorizada exacta y acepta candidatos y factores propuestos sin renunciar a testigos del intervalo completo. Se preservan los resultados negativos y abstenciones de la comparación reproducida con SymPy; no hay una ventaja universal frente a otros métodos convencionales.
 
+## Extensión v0.2.3
+
+[Planificación robusta por fuentes y decodificación](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md). El motor conserva las diferencias de supervivencia entre lecturas algebraicamente equivalentes. Las restricciones solapadas se resuelven mediante cortes y certificados de exclusión; las separables mediante subplanes afines. Los reportes parciales producen un valor identificado, dos estados compatibles con objetivos distintos o certificados de incompatibilidad por rama. Garantías condicionadas a las máscaras declaradas; la búsqueda incompleta devuelve cotas, no un falso óptimo. Se mantiene la compatibilidad con los registros anteriores comprobados.
+
 ## Próximos pasos
 
 1. Ampliar la integración v0.2.0 con composición explícita entre dominios, pruebas independientes y evaluación de experimentos auxiliares.

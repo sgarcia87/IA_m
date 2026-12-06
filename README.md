@@ -19,7 +19,7 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | Repositorio | Función y estado |
 |---|---|
 | **IA_m** (este repositorio) | Proyecto central: arquitectura conceptual, índice y criterios de evaluación. |
-| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.2. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
+| [iam-certified-reasoning](https://github.com/sgarcia87/iam-certified-reasoning) | Motor certificado v0.2.3. [Interfaz ejecutable M1–M12](https://github.com/sgarcia87/iam-certified-reasoning/tree/1567ace5e56d000507d70d652e83463e00ec4deb/integration), verificadores y pruebas de compatibilidad; no composición autónoma general. |
 | [padic-theta-observability](https://github.com/sgarcia87/padic-theta-observability) | Investigación theta consolidada v0.1.6 y [seguimiento analítico](https://github.com/sgarcia87/padic-theta-observability/blob/6f90a57bea0ab150390eac20dc275018e4d17269/docs/ALL_ORDER_AUDIT.md). Revisión humana/formal y prioridad pendientes. |
 | [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
@@ -30,6 +30,8 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
 
 ## Resultados y alcance
+
+- [Observación robusta v0.2.3](https://github.com/sgarcia87/iam-certified-reasoning/blob/1567ace5e56d000507d70d652e83463e00ec4deb/integration/tests/robust_observation/README.md): planificación fija y decodificación con máscaras de fallo declaradas, incluidas fuentes completas y causas comunes. 1.000 planes y 3.000 reportes comprobados por enumeración de estados, 4.002 mutaciones inválidas rechazadas, óptimos de tres y seis lecturas en catálogos redundantes de 96 y 480 sondas. Se revisaron las 23 mutaciones aceptadas del informe previo de Claude: 22 testigos equivalentes o alternativos válidos y un contador diagnóstico no vinculante. No se afirma optimalidad adaptativa, detección autónoma de fallos ni tratamiento de ruido continuo.
 
 - [Comparativa con SymPy y certificación por lotes v0.2.2](https://github.com/sgarcia87/iam-certified-reasoning/blob/3d75fb8b04f92706e8f293bfd3d45bf45d8dd83c/integration/tests/sympy_comparison/README.md): 1.652 casos reproducidos (1.596 certificados, 24 abstenciones compartidas y 32 adicionales). Ventaja de generación local frente a SymPy 1.14 en álgebra modular; NumPy exacto supera al motor original en dimensiones grandes. Reutilización de premisas y certificado del siguiente primo mediante propuestas de factores no confiables. No se afirma superioridad general.
 
