@@ -24,10 +24,25 @@ IA_m pretende conectar esas preguntas con mecanismos de aprendizaje y revisión 
 | [observa-lab](https://github.com/sgarcia87/observa-lab) | Auditoría experimental, [motor v0.1.0](https://github.com/sgarcia87/observa-lab/tree/88747d81ca398ab51e519b207d9b3b6b622fa8e7/engine) de ajuste, calibración y diseño exacto de sondas lineales. Datos de terceros no redistribuidos. |
 | [relational-geometry-observability](https://github.com/sgarcia87/relational-geometry-observability) | Modelos de observación, equivalencia e información perdida. |
 | [elliptic-fourier-duality](https://github.com/sgarcia87/elliptic-fourier-duality) | Fourier y levantamientos p-ádicos. Conserva las antiguas versiones de theta como antecedente. |
-| [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de indistinguibilidad modular. |
+| [modular-homometry](https://github.com/sgarcia87/modular-homometry) | Familias matemáticas de indistinguibilidad modular y diseño de sondas de fase. |
+| [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry) | Ambigüedad de modelos FLRW prescritos y observación relativa de fase. |
 | [spectral-detection-horizons](https://github.com/sgarcia87/spectral-detection-horizons) | Horizontes finitos y transporte local condicional en modelos de cuantiles; no prueba de RH. |
 
 El [mapa de investigación](docs/RESEARCH_MAP.md) contiene el reparto, la procedencia y el estado de cada migración.
+
+## Consolidación de investigación — 7 de diciembre de 2026
+
+Las versiones estables se conservan. Las siguientes instantáneas de investigación incluyen fuentes, evidencia y límites; no son nuevas versiones estables, arbitraje humano ni reivindicaciones de prioridad.
+
+| Línea | Entrega versionada |
+|---|---|
+| IAMath rc3 y rc4 experimental | [Candidatas completas y fuentes de revisión](https://github.com/sgarcia87/iam-certified-reasoning/tree/71b2764c254e0b2bc71e427ae7197c092391999c/candidates/rc4-experimental-2026-12-07): rc3 congelada, M01 estricto y supervisado, M09 racional exacto y respaldo acotado. [Integridad en CI](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47836853557): 425 y 486 hashes de manifiesto, los 426 archivos de rc3 intactos en rc4. |
+| M8 y observabilidad formal | [Híbrido elíptico/Pocklington en Lean](https://github.com/sgarcia87/iam-certified-reasoning/tree/7c0498f59351b0f144e500e03324b289ecf5eab2/formal/m8), [ejecución satisfactoria de 601 cifras](https://github.com/sgarcia87/iam-certified-reasoning/actions/runs/47725394414) y [mínimo de cinco o seis consultas](https://github.com/sgarcia87/iam-certified-reasoning/tree/107757afef7f51e2b1e03cee29f39bb1d07cf027/formal/lean). Son las garantías del modelo y del comprobador Lean correspondientes, no una formalización de todo IAMath. |
+| Homometría matemática | [Fases invisibles, ruido y selector óptimo](https://github.com/sgarcia87/modular-homometry/tree/9e0be43b238265231cb4e505010ae8642be60317/research/phase-probes-2026-12-07): separación fija y adaptativa de hipótesis con costes y error angular acotado. Deriva en bosque, alfabeto finito para la adaptación; no sensibilidad instrumental demostrada. |
+| Homometría cosmológica | [Tres y seis modos y controles de fase](https://github.com/sgarcia87/cosmological-homometry/tree/14d38e8e106eb17b6cd52bcd25aed5b748ac8d46/research/phase-observability-2026-12-07): modelos FLRW prescritos; mejora de contraste al añadir modos, pero señal extremadamente pequeña en el catálogo grande. No nueva teoría gravitatoria. |
+| Observa Lab | [Piloto Georgia, anatasa y estabilidad](https://github.com/sgarcia87/observa-lab/tree/1d2e49b376c7851bfac162b8862efaa6dac6a8f4/research/georgia-2026-12-07) (repositorio privado): cambia el modelo preferido entre regiones de ajuste y validación. No identificación estructural ni homometría exacta demostrada; datos originales de Li3YCl6 pendientes. |
+
+**Precaución de uso:** el verificador M01 antiguo de rc3 admite un contraejemplo con testigos flotantes. La candidata rc4 introduce comprobación entera estricta para M01 lineal y M09 exacto con trazabilidad de la transformación; no debe interpretarse como una corrección de todos los módulos heredados ni un entorno de seguridad completo. Las pruebas internas de rc4 incluyen 144 ejecuciones históricas M01, 319 certificaciones M09, 96 peticiones nuevas mixtas y 1.245 mutaciones rechazadas. La mejora de latencia procede de reutilizar procesos; M8 sigue siendo más lento que PARI con testigos equivalentes. Evaluación externa, revisión formal de las nuevas protecciones y calibración experimental siguen pendientes. No se ha actualizado Zenodo.
 
 ## Resultados y alcance
 
