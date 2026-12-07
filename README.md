@@ -89,7 +89,7 @@ Son especialmente útiles los contraejemplos, las reproducciones independientes,
 
 ## Autoría y licencias
 
-Dirección y autoría original: **Sergi Garcia Mecinas**. Investigación, programación y revisión asistidas por ChatGPT, Dot y Claude en los trabajos recientes.
+Dirección y autoría original: **Sergi Garcia Mecinas**. Investigación, programación y revisión asistidas por ChatGPT y Claude en los trabajos recientes.
 
 Se conservan las licencias originales: [MIT para el código histórico](LICENSE%20MIT) y [CC BY-SA 4.0 para el contenido no-código de IA_m](LICENSE-CC-BY-SA-4.0.txt). Los repositorios relacionados mantienen sus propias condiciones de uso. La reorganización no relicencia materiales ni incorpora automáticamente paquetes privados.
 
