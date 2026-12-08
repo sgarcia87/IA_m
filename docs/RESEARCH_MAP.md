@@ -122,3 +122,9 @@ La [rama histórica](https://github.com/sgarcia87/IA_m/tree/legacy/semantic-prot
 ## Política de actualización
 
 Un avance publicado debe especificar qué cambió, qué modelo y alcance se utilizaron, qué control se aplicó, qué resultados se reprodujeron y qué sigue pendiente. Los manifiestos, metadatos de citación y referencias versionadas deben mantenerse coherentes cuando corresponda. No convertir una prueba finita en un teorema por acumulación de ensayos, ni una auditoría asistida por IA en arbitraje humano.
+
+## Continuidad — 8 de diciembre de 2026
+
+- [Observa Lab: consolidación cristalográfica experimental](https://github.com/sgarcia87/observa-lab/tree/fe6f3c30e3ff41850475a58e17bef441175109da/research/2026-12-08/crystallography-preview) (privado): cadena de cinco paquetes congelados con 282 hashes, interfaz común de verificación y reproducción, 5/5 fases reproducidas y 10/10 rutas comprobadas. La distinción entre observadores y las limitaciones de difracción de polvo se conservan; DIFFaX/FAULTS y validación experimental independiente siguen pendientes.
+- [Horizontes: ζ y ventanas de primos](https://github.com/sgarcia87/spectral-detection-horizons/tree/ee771803526bb4c22d242a75a0463aeddf888d2a/research/zeta-prime-windows-2026-12-08): revisión condicional del transporte de e/4 y una línea separada de cancelación cuadrática aritmética. Los 65 intervalos archivados y las 13 escalas numéricas son evidencia finita; no prueban RH. La nota privada no se deposita íntegramente.
+- IAMath RC7.9 y los teoremas de homometría conservan sus propios ámbitos. No se ha modificado la integración estable ni se confunde el lanzador de Observa Lab con el supervisor oficial de IAMath. Las ramas experimentales son puntos de recuperación versionados; no se ha cambiado Zenodo.
